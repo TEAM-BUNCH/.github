@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/5552c02e-215f-4d34-8f69-1d2ea2c80cff" alt="BUNCH 앱 아이콘" width="96" />
+<img src="https://github.com/user-attachments/assets/d4884ea9-0777-4055-916b-8a609a34b3a7" alt="BUNCH 앱 아이콘" width="96" />
 
 <h2>BUNCH 번치</h2>
 
@@ -12,7 +12,7 @@
 
 <br/>
 
-<img width="100%" alt="BUNCH 소개" src="https://github.com/user-attachments/assets/39fa6d92-9e98-476f-8cf1-a72f9714bedb" />
+<img width="100%" alt="bunch 앱 화면을 들고 있는 모습" src="https://github.com/user-attachments/assets/816c439c-f793-499b-895b-fd973355ecfa" />
 
 ## Repositories
 
