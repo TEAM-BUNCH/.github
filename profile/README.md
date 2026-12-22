@@ -31,12 +31,14 @@
   <tr>
     <td align="center"><img src="https://github.com/KyeongJooni.png" width="120" alt="이경준 프로필" /></td>
     <td align="center"><img src="https://github.com/Hyochan02.png" width="120" alt="진효찬 프로필" /></td>
+    <td align="center"><img src="https://github.com/yewon20804.png" width="120" alt="김예원 프로필" /></td>
     <td align="center"><img src="https://github.com/wingwogus.png" width="120" alt="이재현 프로필" /></td>
     <td align="center"><img src="https://github.com/seohyunk09.png" width="120" alt="강서현 프로필" /></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/KyeongJooni">이경준</a></td>
     <td align="center"><a href="https://github.com/Hyochan02">진효찬</a></td>
+    <td align="center"><a href="https://github.com/yewon20804">김예원</a></td>
     <td align="center"><a href="https://github.com/wingwogus">이재현</a></td>
     <td align="center"><a href="https://github.com/seohyunk09">강서현</a></td>
   </tr>
