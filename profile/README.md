@@ -25,7 +25,7 @@
 
 <table>
   <tr>
-    <th align="center" colspan="2">Frontend</th>
+    <th align="center" colspan="3">Frontend</th>
     <th align="center" colspan="2">Backend</th>
   </tr>
   <tr>
