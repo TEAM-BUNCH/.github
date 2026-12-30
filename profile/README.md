@@ -6,7 +6,7 @@
 
 <p>함께한 순간이 모이는 곳</p>
 
-<a href="https://app.bunch.kr"><img src="https://img.shields.io/badge/서비스-app.bunch.kr-111111?style=flat-square" alt="서비스 바로가기" /></a>
+<a href="https://bunch.kr"><img src="https://img.shields.io/badge/서비스-app.bunch.kr-111111?style=flat-square" alt="서비스 바로가기" /></a>
 
 </div>
 
